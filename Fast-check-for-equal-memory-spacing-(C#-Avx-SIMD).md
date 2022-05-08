@@ -1,4 +1,4 @@
-```
+```csharp
         [MethodImpl(MethodImplOptions.AggressiveInlining)]
 #if !STANDALONE_VSBUILD
         [Unity.Burst.BurstCompile]
